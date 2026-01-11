@@ -1,0 +1,14 @@
+[
+    {
+        "task": "call to karthik",
+        "completed": false,
+        "priority": "High",
+        "due": "N/A"
+    },
+    {
+        "task": "karhik",
+        "completed": false,
+        "priority": "Medium",
+        "due": "2026-01-11"
+    }
+]
